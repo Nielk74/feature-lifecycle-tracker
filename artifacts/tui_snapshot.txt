@@ -1,0 +1,41 @@
+┌───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+│ Dashboard                                                                                                             
+├───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+│  [bold cyan]Feature Lifecycle Tracker[/]  [bright_black]Modern grid inspired by lazygit/nvim[/]                       
+│  [bright_black]Tickets:[/] 10/10   [bright_black]Search:[/] None   [bright_black]Status:[/] All                       
+└───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+┌────────────────────────────────────────────────────────────────────────────────────────────┐                          
+│ Tickets                                                                                    │                          
+├────────────────────────────────────────────────────────────────────────────────────────────┤                          
+│  [bright_black]KEY        SUMMARY                                            STAGE          ENV[/]          │         
+│  [bright_black]─ [bright_black]─ [bright_black]─ [bright_black]─ [bright_black]─ [bright_black]─ [bright_black]─ [brig
+│ [reverse] ❯ [green]●[/] [bold]PROJ-100  [/]  Implement user authentication feature               [bright_black]Stage[/
+│    [magenta]◐[/] [bold]PROJ-101  [/]  Add dark mode theme toggle                          [bright_black]Stage[/] BUILD
+│    [yellow]◐[/] [bold]PROJ-102  [/]  Fix payment processing bug                          [bright_black]Stage[/] BUILD 
+│    [green]●[/] [bold]PROJ-103  [/]  Add export to CSV functionality                     [bright_black]Stage[/] RELEASE
+│    [green]●[/] [bold]PROJ-104  [/]  Update notification email templates                 [bright_black]Stage[/] DEPLOYM
+│    [yellow]◐[/] [bold]PROJ-105  [/]  Refactor database connection pooling                [bright_black]Stage[/] BUILD 
+│    [green]●[/] [bold]PROJ-106  [/]  Add new analytics dashboard                         [bright_black]Stage[/] DEPLOYM
+│    [cyan]○[/] [bold]PROJ-107  [/]  Implement rate limiting for API endpoints           [bright_black]Stage[/] JIRA    
+│    [yellow]◐[/] [bold]PROJ-108  [/]  Add pagination to search results                    [bright_black]Stage[/] BRANCH
+│    [white]○[/] [bold]PROJ-109  [/]  Fix critical security vulnerability                 [bright_black]Stage[/] DEPLOYM
+└────────────────────────────────────────────────────────────────────────────────────────────┘                          
+                                                                                                                        
+                                                                                                                        
+┌───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+│ Shortcuts                                                                                                             
+├───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+│  [bright_black]q[/] Quit   [bright_black]j/k[/] Move   [bright_black]/[/] Search   [bright_black]f[/] Filter   [bright
+└───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+
+
+
+
+
+
+
+
+

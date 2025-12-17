@@ -48,3 +48,6 @@ htmlcov/
 
 # Distribution
 *.whl
+
+# Artifacts
+artifacts/*.png
